@@ -238,7 +238,7 @@ runs:
             sudo chown "$(id -u):$(id -g)" PKGBUILD .
             chmod u+rw PKGBUILD
             chmod u+rwx .
-        
+
             updpkgsums
             sudo git add PKGBUILD
             sudo git commit -m"[prepare] ${KERNEL}: Update config" || true
